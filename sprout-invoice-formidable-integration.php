@@ -1,11 +1,17 @@
 <?php if ( ! defined( 'ABSPATH' ) ) { exit; }
 
+
+if ( ! defined( 'SI_FORMIDABLE_EOL_NOTICE' ) ) {
+	define( 'SI_FORMIDABLE_EOL_NOTICE', true );
+	require_once dirname( __FILE__ ) . '/inc/class-formidable-eol-notice.php';
+}
+
 /*
  * Plugin Name: Sprout Invoices + Formidable Forms
  * Plugin URI: https://sproutapps.co/sprout-invoices/integrations/
  * Description: Allows for a form submitted by Formidable Forms to create all necessary records to send your client an invoice or estimate.
  * Author: Sprout Apps
- * Version: 1.3
+ * Version: 1.3.1
  * Author URI: https://sproutapps.co
  * Text Domain: sprout-invoices
  * Domain Path: languages
